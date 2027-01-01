@@ -1,0 +1,9 @@
+list_group,messages,signed,unescaped_body,before_any,before_aligned,smtp_any,smtp_aligned,smtp_lost_any,smtp_lost_aligned,smtp_refold_none_any,smtp_refold_none_aligned,smtp_refold_none_lost_any,smtp_refold_none_lost_aligned,smtp_no_limit_any,smtp_no_limit_aligned,smtp_no_limit_lost_any,smtp_no_limit_lost_aligned,compat32_any,compat32_aligned,compat32_lost_any,compat32_lost_aligned
+gnu/bug-bash/2022,424,295,0,100,98,98,97,2,1,100,98,0,0,100,98,0,0,100,98,0,0
+gnu/bug-gnu-emacs/2025,2667,2667,100,2661,792,30,30,2631,762,2661,792,0,0,2661,792,0,0,2656,792,5,0
+gnu/emacs-devel/2022,3872,3184,52,2241,2149,1616,1524,625,625,2241,2149,0,0,2241,2149,0,0,2236,2144,5,5
+gnu/emacs-devel/2025,1221,1178,21,668,661,599,599,69,62,668,661,0,0,668,661,0,0,666,659,2,2
+ietf/ietf-announce/2022,257,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ietf/ietf/2021,2926,1870,3,563,423,353,335,210,88,563,423,0,0,563,423,0,0,563,423,0,0
+ietf/ietf/2022,373,226,0,75,59,36,34,39,25,75,59,0,0,75,59,0,0,75,59,0,0
+ietf/last-call/2022,618,400,1,28,21,21,21,7,0,28,21,0,0,28,21,0,0,28,21,0,0

@@ -1,0 +1,66 @@
+archive,signer_group,header_canon,alg,before,after_smtp,after_smtp_refold_none,after_smtp_no_limit,after_compat32,sig_header_ew_smtp,signatures
+gnu,gnu,relaxed,rsa-sha256,pass,malformed,pass,pass,pass,1,2667
+gnu,google,relaxed,rsa-sha256,revoked,nokey,nokey,nokey,nokey,0,1724
+gnu,other,relaxed,rsa-sha256,pass,pass,pass,pass,pass,0,1386
+gnu,gnu,relaxed,rsa-sha256,pass,pass,pass,pass,pass,0,1132
+gnu,other,relaxed,rsa-sha256,fail,fail,fail,fail,fail,0,1114
+gnu,gnu,relaxed,rsa-sha256,fail,fail,fail,fail,fail,0,764
+ietf,google,relaxed,rsa-sha256,revoked,nokey,nokey,nokey,nokey,0,678
+gnu,yahoo_aol,relaxed,rsa-sha256,pass,malformed,pass,pass,pass,1,568
+ietf,other,relaxed,rsa-sha256,pass,pass,pass,pass,pass,0,493
+ietf,other,relaxed,rsa-sha256,fail,fail,fail,fail,fail,0,286
+ietf,microsoft,relaxed,rsa-sha256,pass,malformed,pass,pass,pass,1,240
+gnu,other,relaxed,rsa-sha256,revoked,nokey,nokey,nokey,nokey,0,226
+ietf,other,relaxed,rsa-sha256,revoked,nokey,nokey,nokey,nokey,0,224
+gnu,other,relaxed,rsa-sha256,nokey,nokey,nokey,nokey,nokey,0,164
+gnu,microsoft,relaxed,rsa-sha256,pass,malformed,pass,pass,pass,1,145
+gnu,other,relaxed,rsa-sha256,dnserror,nokey,nokey,nokey,nokey,0,135
+ietf,other,simple,rsa-sha256,nokey,malformed,nokey,nokey,nokey,1,91
+ietf,google,relaxed,rsa-sha256,nokey,nokey,nokey,nokey,nokey,0,90
+ietf,other,relaxed,rsa-sha1,nokey,nokey,nokey,nokey,nokey,0,88
+ietf,yahoo_aol,relaxed,rsa-sha256,pass,malformed,pass,pass,pass,1,73
+ietf,"other, Google Workspace selector",relaxed,rsa-sha256,pass,pass,pass,pass,pass,0,67
+ietf,other,relaxed,rsa-sha256,nokey,nokey,nokey,nokey,nokey,0,67
+ietf,other,simple,rsa-sha256,fail,fail,fail,fail,fail,0,67
+gnu,other,relaxed,rsa-sha256,pass,fail,pass,pass,pass,1,59
+ietf,other,relaxed,rsa-sha256,dnserror,nokey,nokey,nokey,nokey,0,52
+gnu,other,simple,rsa-sha256,fail,fail,fail,fail,fail,0,43
+gnu,microsoft,relaxed,rsa-sha256,fail,malformed,fail,fail,fail,1,42
+ietf,microsoft,relaxed,rsa-sha256,fail,malformed,fail,fail,fail,1,36
+ietf,other,simple,rsa-sha256,dnserror,malformed,nokey,nokey,nokey,1,28
+ietf,"other, Exchange-style selector",relaxed,rsa-sha256,fail,malformed,fail,fail,fail,1,27
+gnu,yahoo_aol,relaxed,rsa-sha256,fail,malformed,fail,fail,fail,1,25
+gnu,other,simple,rsa-sha256,dnserror,nokey,nokey,nokey,nokey,0,24
+ietf,"other, Exchange-style selector",relaxed,rsa-sha256,pass,malformed,pass,pass,pass,1,22
+ietf,other,simple,rsa-sha256,dnserror,nokey,nokey,nokey,nokey,0,21
+gnu,other,simple,rsa-sha256,fail,malformed,fail,fail,fail,1,17
+gnu,other,relaxed,rsa-sha256,pass,fail,pass,pass,pass,0,17
+gnu,google,relaxed,rsa-sha256,nokey,nokey,nokey,nokey,nokey,0,14
+gnu,other,simple,rsa-sha256,nokey,nokey,nokey,nokey,nokey,0,14
+gnu,"other, Google Workspace selector",relaxed,rsa-sha256,pass,pass,pass,pass,pass,0,14
+ietf,"other, Exchange-style selector",relaxed,rsa-sha256,dnserror,malformed,nokey,nokey,nokey,1,12
+gnu,"other, Google Workspace selector",relaxed,rsa-sha256,fail,fail,fail,fail,fail,0,12
+ietf,other,simple,rsa-sha256,nokey,nokey,nokey,nokey,nokey,0,10
+ietf,"other, Google Workspace selector",relaxed,rsa-sha256,fail,fail,fail,fail,fail,0,9
+ietf,"other, Exchange-style selector",relaxed,rsa-sha256,nokey,malformed,nokey,nokey,nokey,1,9
+gnu,other,relaxed,rsa-sha256,nokey,nokey,nokey,nokey,nokey,1,8
+gnu,"other, Exchange-style selector",relaxed,rsa-sha256,fail,malformed,fail,fail,fail,1,7
+ietf,other,relaxed,rsa-sha256,pass,fail,pass,pass,pass,0,6
+gnu,yahoo_aol,relaxed,rsa-sha256,dnserror,malformed,nokey,nokey,nokey,1,6
+gnu,other,simple,rsa-sha256,nokey,malformed,nokey,nokey,nokey,1,6
+gnu,other,simple,ed25519-sha256,dnserror,nokey,nokey,nokey,nokey,0,6
+gnu,"other, Exchange-style selector",relaxed,rsa-sha256,pass,malformed,pass,pass,pass,1,5
+gnu,other,relaxed,rsa-sha256,fail,malformed,fail,fail,fail,1,4
+gnu,"other, Exchange-style selector",relaxed,rsa-sha256,dnserror,malformed,nokey,nokey,nokey,1,4
+ietf,"other, Google Workspace selector",relaxed,rsa-sha256,dnserror,nokey,nokey,nokey,nokey,0,4
+ietf,"other, Google Workspace selector",relaxed,rsa-sha256,nokey,nokey,nokey,nokey,nokey,0,3
+ietf,"other, Google Workspace selector",relaxed,rsa-sha256,pass,fail,pass,pass,pass,0,3
+ietf,other,relaxed,ed25519-sha256,fail,fail,fail,fail,fail,0,2
+gnu,gnu,relaxed,rsa-sha256,pass,fail,pass,pass,pass,0,2
+gnu,other,relaxed,rsa-sha256,fail,fail,fail,fail,fail,1,2
+gnu,other,relaxed,ed25519-sha256,fail,fail,fail,fail,fail,0,2
+ietf,other,simple,rsa-sha1,fail,fail,fail,fail,fail,0,2
+gnu,other,relaxed,rsa-sha1,nokey,nokey,nokey,nokey,nokey,0,1
+gnu,"other, Exchange-style selector",relaxed,rsa-sha256,fail,fail,fail,fail,fail,0,1
+gnu,other,simple,rsa-sha256,dnserror,malformed,nokey,nokey,nokey,1,1
+ietf,other,relaxed,rsa-sha256,revoked,nokey,nokey,nokey,nokey,1,1

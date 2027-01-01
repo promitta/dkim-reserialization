@@ -1,0 +1,9 @@
+group,messages,msgs_dkim,msgs_dkim_at_risk,msgs_dkim_at_risk_ew,msgs_error,msgs_ew_archive_added,msgs_ew_auth,msgs_ew_excluding_archive,msgs_ew_other_standard,msgs_ew_vendor,msgs_gained_ew_ascii,msgs_long_line,msgs_relaxed_change,msgs_simple_change
+gnu/bug-bash/2022,424,295,7,7,0,0,7,242,0,241,242,358,242,356
+gnu/bug-gnu-emacs/2025,2667,2667,2667,2667,0,0,2667,2667,11,868,2667,2667,2667,2667
+gnu/emacs-devel/2022,3872,3184,735,732,0,0,740,1508,0,1447,1508,2480,1517,2426
+gnu/emacs-devel/2025,1221,1178,79,76,0,0,59,482,17,459,482,933,484,919
+ietf/ietf-announce/2022,257,0,0,0,0,257,0,0,0,0,257,257,257,257
+ietf/ietf/2021,2926,1870,448,334,0,0,326,1387,21,1321,1387,2926,1585,2926
+ietf/ietf/2022,373,226,74,55,0,0,54,188,3,181,188,373,239,373
+ietf/last-call/2022,618,400,101,80,0,0,81,266,0,255,266,618,318,618

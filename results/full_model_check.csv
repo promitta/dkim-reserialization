@@ -1,0 +1,14 @@
+writer,per_field_model,real_roundtrip,signatures
+compat32,fail,fail,2596
+compat32,nokey,nokey,3610
+compat32,pass,pass,6866
+smtp,fail,fail,2524
+smtp,malformed,malformed,4035
+smtp,nokey,nokey,3475
+smtp,pass,pass,3038
+smtp_no_limit,fail,fail,2596
+smtp_no_limit,nokey,nokey,3610
+smtp_no_limit,pass,pass,6866
+smtp_refold_none,fail,fail,2596
+smtp_refold_none,nokey,nokey,3610
+smtp_refold_none,pass,pass,6866

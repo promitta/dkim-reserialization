@@ -1,0 +1,13 @@
+key_bits,layout,header_canon,original,smtp,smtp_ew,smtp_refold_none,smtp_refold_none_ew,smtp_no_limit,smtp_no_limit_ew,compat32,compat32_ew,smtputf8_998,smtputf8_998_ew,smtp_then_b4_repair
+1024,unbroken b=,relaxed,pass,malformed,1,pass,0,pass,0,pass,0,pass,0,pass
+1024,unbroken b=,simple,pass,malformed,1,pass,0,pass,0,fail,0,pass,0,fail
+1024,folded b=,relaxed,pass,pass,0,pass,0,pass,0,pass,0,pass,0,pass
+1024,folded b=,simple,pass,fail,0,pass,0,pass,0,fail,0,pass,0,fail
+1024,"folded b=, long h= list",relaxed,pass,fail,1,pass,0,pass,0,pass,0,pass,0,pass
+1024,"folded b=, long h= list",simple,pass,fail,1,pass,0,pass,0,fail,0,pass,0,fail
+2048,unbroken b=,relaxed,pass,malformed,1,pass,0,pass,0,pass,0,pass,0,pass
+2048,unbroken b=,simple,pass,malformed,1,pass,0,pass,0,fail,0,pass,0,fail
+2048,folded b=,relaxed,pass,pass,0,pass,0,pass,0,pass,0,pass,0,pass
+2048,folded b=,simple,pass,fail,0,pass,0,pass,0,fail,0,pass,0,fail
+2048,"folded b=, long h= list",relaxed,pass,fail,1,pass,0,pass,0,pass,0,pass,0,pass
+2048,"folded b=, long h= list",simple,pass,fail,1,pass,0,pass,0,fail,0,pass,0,fail
